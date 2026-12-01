@@ -1,0 +1,11 @@
+pandas
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+schedule
+jinja2
+python-dateutil
+aiosmtplib
+email-validator
+APScheduler

@@ -1,0 +1,16 @@
+timestamp,recipient,subject,status
+"2026-11-27 00:47:14,535",aarav@example.com,Assignment Submission,SIMULATED
+"2026-11-27 00:47:14,539",priya@example.com,Team Meeting,SIMULATED
+"2026-11-27 00:47:14,540",rahul@example.com,Project Deadline,SIMULATED
+"2026-11-27 00:47:14,541",ananya@example.com,Training Session,SIMULATED
+"2026-11-27 00:47:14,542",vikram@example.com,Payment Reminder,SIMULATED
+"2026-11-27 01:03:47,273",aarav@example.com,Assignment Submission,SIMULATED
+"2026-11-27 01:03:47,745",priya@example.com,Team Meeting,SIMULATED
+"2026-11-27 01:03:47,752",rahul@example.com,Project Deadline,SIMULATED
+"2026-11-27 01:03:47,759",ananya@example.com,Training Session,SIMULATED
+"2026-11-27 01:03:47,768",vikram@example.com,Payment Reminder,SIMULATED
+"2026-11-27 01:11:34,389",aarav@example.com,Assignment Submission,SIMULATED
+"2026-11-27 01:11:34,870",priya@example.com,Team Meeting,SIMULATED
+"2026-11-27 01:11:34,878",rahul@example.com,Project Deadline,SIMULATED
+"2026-11-27 01:11:34,888",ananya@example.com,Training Session,SIMULATED
+"2026-11-27 01:11:34,895",vikram@example.com,Payment Reminder,SIMULATED

@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Automation System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>MailFlow</h2>
+    <p class="subtitle">EMAIL AUTOMATION</p>
+
+    <nav>
+        <a href="#" class="active" onclick="showPage('dashboard',this); return false;">Dashboard</a>
+        <a href="#" onclick="showPage('contacts',this); return false;">Contacts</a>
+        <a href="#" onclick="showPage('reminders',this); return false;">Reminders</a>
+        <a href="#" onclick="showPage('logs',this); return false;">Email Logs</a>
+    </nav>
+
+    <div class="sidebar-bottom">Email Automation System</div>
+</div>
+
+<main class="main-content">
+
+<header>
+    <div>
+        <h1 id="page-title">Dashboard</h1>
+        <p>Manage your email reminders and automation.</p>
+    </div>
+
+    <button onclick="loadDashboard()">Refresh Data</button>
+</header>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="page">
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <p>Total Contacts</p>
+            <h2 id="total-contacts">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Total Reminders</p>
+            <h2 id="total-reminders">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Pending Reminders</p>
+            <h2 id="pending-reminders">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Sent / Simulated Emails</p>
+            <h2 id="sent-reminders">0</h2>
+        </div>
+
+    </div>
+
+    <div class="panel">
+        <h2>System Overview</h2>
+        <p id="connection-status">Checking connection...</p>
+    </div>
+
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts" class="page hidden">
+
+    <div class="panel">
+
+        <h2>Add New Contact</h2>
+
+        <form id="contact-form" class="contact-form">
+
+            <div class="form-group">
+                <label for="contact-id">Contact ID</label>
+                <input
+                    type="number"
+                    id="contact-id"
+                    placeholder="Enter contact ID"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    placeholder="Enter full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                    type="email"
+                    id="contact-email"
+                    placeholder="Enter email address"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-timezone">Timezone</label>
+                <input
+                    type="text"
+                    id="contact-timezone"
+                    value="Asia/Kolkata"
+                    required
+                >
+            </div>
+
+            <button type="submit">Add Contact</button>
+
+        </form>
+
+        <p id="contact-message"></p>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>Contact List</h2>
+
+        <button onclick="loadContacts()">Refresh Contacts</button>
+
+        <div id="contacts-table"></div>
+
+    </div>
+
+</section>
+
+<!-- REMINDERS -->
+<section id="reminders" class="page hidden">
+
+    <div class="panel">
+
+        <h2>Create New Reminder</h2>
+
+        <form id="reminder-form">
+
+            <div class="form-group">
+                <label for="reminder-id">Reminder ID</label>
+                <input type="number" id="reminder-id" placeholder="Enter reminder ID" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reminder-contact">Contact ID</label>
+                <input type="number" id="reminder-contact" placeholder="Enter contact ID" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reminder-title">Reminder Title</label>
+                <input type="text" id="reminder-title" placeholder="Enter reminder title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reminder-date">Scheduled Date and Time</label>
+                <input type="datetime-local" id="reminder-date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reminder-template">Email Template</label>
+                <select id="reminder-template" required>
+                    <option value="assignment">Assignment Template</option>
+                    <option value="meeting">Meeting Template</option>
+                </select>
+            </div>
+
+            <button type="submit">Create Reminder</button>
+
+        </form>
+
+        <p id="reminder-message"></p>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>Reminder List</h2>
+
+        <button onclick="loadReminders()">Refresh Reminders</button>
+
+        <div id="reminders-table"></div>
+
+    </div>
+
+</section>
+
+<!-- EMAIL LOGS -->
+<section id="logs" class="page hidden">
+
+    <div class="panel">
+
+        <h2>Email Activity Logs</h2>
+
+        <button onclick="loadLogs()">Refresh Logs</button>
+
+        <div id="logs-table"></div>
+
+    </div>
+
+</section>
+
+</main>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

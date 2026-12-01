@@ -1,0 +1,25 @@
+2026-11-27 00:46:33,486 - INFO - Email Automation System started.
+2026-11-27 00:46:33,486 - WARNING - This is a sample warning.
+2026-11-27 00:46:33,487 - ERROR - This is a sample error.
+2026-11-27 00:47:14,535 - INFO - Email simulated for aarav@example.com | Subject: Assignment Submission
+2026-11-27 00:47:14,539 - INFO - Email simulated for priya@example.com | Subject: Team Meeting
+2026-11-27 00:47:14,540 - INFO - Email simulated for rahul@example.com | Subject: Project Deadline
+2026-11-27 00:47:14,541 - INFO - Email simulated for ananya@example.com | Subject: Training Session
+2026-11-27 00:47:14,542 - INFO - Email simulated for vikram@example.com | Subject: Payment Reminder
+2026-11-27 01:03:47,273 - INFO - Email simulated for aarav@example.com | Subject: Assignment Submission
+2026-11-27 01:03:47,745 - INFO - Email simulated for priya@example.com | Subject: Team Meeting
+2026-11-27 01:03:47,752 - INFO - Email simulated for rahul@example.com | Subject: Project Deadline
+2026-11-27 01:03:47,759 - INFO - Email simulated for ananya@example.com | Subject: Training Session
+2026-11-27 01:03:47,768 - INFO - Email simulated for vikram@example.com | Subject: Payment Reminder
+2026-11-27 01:04:34,994 - INFO - Reminder 1 scheduled for 2026-12-01 09:00:00.
+2026-11-27 01:04:34,995 - INFO - Reminder 2 scheduled for 2026-12-01 10:00:00.
+2026-11-27 01:04:34,995 - INFO - Reminder 3 scheduled for 2026-12-02 09:00:00.
+2026-11-27 01:04:34,995 - INFO - Reminder 4 scheduled for 2026-12-02 14:00:00.
+2026-11-27 01:04:34,996 - INFO - Reminder 5 scheduled for 2026-12-03 09:00:00.
+2026-11-27 01:04:34,996 - WARNING - Skipping past reminder 0.
+2026-11-27 01:11:34,389 - INFO - Email simulated for aarav@example.com | Subject: Assignment Submission
+2026-11-27 01:11:34,870 - INFO - Email simulated for priya@example.com | Subject: Team Meeting
+2026-11-27 01:11:34,878 - INFO - Email simulated for rahul@example.com | Subject: Project Deadline
+2026-11-27 01:11:34,888 - INFO - Email simulated for ananya@example.com | Subject: Training Session
+2026-11-27 01:11:34,895 - INFO - Email simulated for vikram@example.com | Subject: Payment Reminder
+2026-11-27 01:32:05,222 - INFO - Email simulated for testuser@example.com | Subject: Test Assignment
